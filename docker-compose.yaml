@@ -1,0 +1,7 @@
+services:
+  home-server-demo:
+    build: .
+    image: home-server-demo:1.0
+    ports:
+      - "80:80/tcp"
+      - "4000:4000/udp"
